@@ -86,6 +86,7 @@ body {
   justify-content: space-between;
   align-items: flex-start;
   gap: 32px;
+  margin-top: 50px;
 }
 
 .indiv-card {
@@ -101,3 +102,32 @@ body {
   margin-bottom: 8px;
   box-sizing: border-box;
 }
+
+.content-3 {
+  background-image: url(https://img.memebuilder.ai/supermeme/Angry-Dumbledore.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 50px;
+}
+
+.content-3 .container{
+  margin: 0 auto;
+  max-width: 800px;
+}
+
+.content-3 .quote {
+  font-size: x-large;
+  text-align: left;
+  color: white;
+}
+
+.content-3 .quote-yapper{
+  color: white;
+  text-align: center;
+}
+
+.quote-yapper strong{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
