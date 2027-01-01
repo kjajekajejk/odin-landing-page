@@ -175,5 +175,13 @@ body {
   padding: 5px 15px;
 }
 
+footer {
+  text-align: center;
+  background-color: black;
+  color: white;
+}
 
-
+footer a{
+  text-decoration: none;
+  color: green;
+}
