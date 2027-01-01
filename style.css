@@ -111,7 +111,7 @@ body {
   padding: 50px;
 }
 
-.content-3 .container{
+.content-3 .container {
   margin: 0 auto;
   max-width: 800px;
 }
@@ -122,12 +122,58 @@ body {
   color: white;
 }
 
-.content-3 .quote-yapper{
+.content-3 .quote-yapper {
   color: white;
   text-align: center;
 }
 
-.quote-yapper strong{
-  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+.quote-yapper strong {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
 }
+
+.content-4 {
+  background-color: palegoldenrod;
+  padding: 50px;
+}
+
+.content-4 .bauxx {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  max-width: 800px;
+  border: 3px solid rgb(255, 0, 179);
+  border-radius: 12px;
+  background-color: bisque;
+  overflow: hidden;
+}
+
+.content-4 .text {
+  flex: 2 1 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 24px 40px;
+  box-sizing: border-box;
+  font-family: cursive;
+}
+
+.content-4 .fifty-cent {
+  flex: 1 1 260px;
+  min-height: 140px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 24px 40px;
+  box-sizing: border-box;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ95i5uvGEEtrsBoN_G-3Tyv2qUzlMHk1XjQSoY8kclQw&s=10);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center 40%;
+}
+
+.content-4 button {
+  padding: 5px 15px;
+}
+
+
 
